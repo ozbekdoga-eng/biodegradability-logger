@@ -1,0 +1,6 @@
+adafruit-circuitpython-dht
+adafruit-blinka
+w1thermsensor
+google-api-python-client
+google-auth
+google-auth-oauthlib
